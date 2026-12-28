@@ -116,11 +116,18 @@
 .apt-card-actions {
   display: flex;
   align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
+  gap: 6px;
+  flex-wrap: nowrap;
   margin-top: 12px;
   padding-top: 10px;
   border-top: 1px solid #e5eaf0;
+}
+
+.apt-card-actions .btn-primary,
+.apt-card-actions .btn-danger {
+  padding: 7px 12px;
+  font-size: 12px;
+  white-space: nowrap;
 }
 
 /* EMR 3-Column Layout */
