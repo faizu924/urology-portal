@@ -311,6 +311,9 @@
   .apt-expanded-body {
     grid-template-columns: 1fr;
   }
+  .apt-card-actions {
+    flex-wrap: wrap;
+  }
 }
 
 @media (max-width: 640px) {
